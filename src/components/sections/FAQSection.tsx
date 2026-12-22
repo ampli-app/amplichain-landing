@@ -20,7 +20,7 @@ const FAQSection: React.FC = () => {
     },
     {
       question: "Co zyskują pierwsi użytkownicy?",
-      answer: "Pierwsi użytkownicy dostają odznakę Founding Member z numerem członkowskim, widoczną na profilu i przy ofertach. Do tego zwrot do 500 zł na pierwszym zleceniu usługowym - finansowany przez platformę, nie z Twojej wypłaty.",
+      answer: "Pierwsi użytkownicy dostają odznakę Founding Member z numerem członkowskim, widoczną na profilu i przy ofertach.",
     },
     {
       question: "Czy platforma jest tylko dla profesjonalistów?",

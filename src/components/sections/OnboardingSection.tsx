@@ -86,7 +86,7 @@ const OnboardingSection: React.FC = () => {
               </h3>
               <p className="text-base sm:text-lg lg:text-xl text-white/65 max-w-3xl mx-auto leading-relaxed mb-6 sm:mb-8 px-2">
                 Przekształć swoją muzyczną pasję w stabilne źródło dochodu.
-                Sprzedawaj sprzęt, oferuj usługi i rozwijaj swój biznes z najniższymi prowizjami na rynku.
+                Sprzedawaj sprzęt, oferuj usługi i rozwijaj swój biznes.
               </p>
 
               <div className="my-6 sm:my-8 flex flex-col sm:flex-row gap-4 justify-center items-center px-2">

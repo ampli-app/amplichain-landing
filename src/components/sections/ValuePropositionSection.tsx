@@ -5,11 +5,6 @@ import { ArrowRight } from 'lucide-react';
 const ValuePropositionSection: React.FC = () => {
   const benefits = [
     {
-      image: "./images/prow.webp",
-      title: "Najniższe prowizje",
-      description: "Więcej pieniędzy zostaje u Ciebie - prowizje niższe niż na Allegro i Fiverr",
-    },
-    {
       image: "./images/spol.webp",
       title: "Prawdziwa społeczność",
       description: "Szukaj sprzętu, poznawaj ludzi z branży, korzystaj z usług profesjonalistów",
@@ -22,7 +17,7 @@ const ValuePropositionSection: React.FC = () => {
     {
       image: "./images/rocket.webp",
       title: "Status Founding Member",
-      description: "Pierwsi użytkownicy dostają odznakę Founding Member z numerem członkowskim i zwrot do 500 zł na pierwszym zleceniu usługowym",
+      description: "Pierwsi użytkownicy dostają odznakę Founding Member z numerem członkowskim",
     }
   ];
 
@@ -51,7 +46,7 @@ const ValuePropositionSection: React.FC = () => {
         </div>
 
         {/* Benefits Grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-16 sm:mb-20">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-16 sm:mb-20">
           {benefits.map((benefit, index) => (
             <div key={index} className="group bg-white rounded-[20px] p-6 sm:p-7 shadow-card hover:shadow-hover transition-all duration-200 flex flex-col">
               <div className="relative mb-6">
